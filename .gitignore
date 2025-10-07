@@ -1,0 +1,27 @@
+# Project ignores
+/data/
+/build/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Binaries
+*.exe
+*.dll
+*.lib
+*.obj
+*.pdb
+
+# Archives and dumps
+*.gz
+*.zip
+*.7z
+*.tar
+*.log
+
+# IDE/OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
